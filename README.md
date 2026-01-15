@@ -1,8 +1,5 @@
-<h1 align="center">
-  <a href="#" style="text-decoration: none; color: inherit;">
-    { DB }
-  </a>
-</h1>
+<h1 align="center">{ DB }</h1>
+
 
 <p align="center">
   <a href="#">
